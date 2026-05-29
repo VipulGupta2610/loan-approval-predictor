@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 app = Flask(__name__)
-CORS(app, resources={r"/*": {"origins": "http://localhost:5173"}})
+CORS(app, resources={r"/*": {"origins": ["https://loan-approval-frontend-27g3.onrender.com","http://localhost:5173"]}})
 
 model = joblib.load("loan_model.pkl")
 scaler = joblib.load("scaler.pkl")

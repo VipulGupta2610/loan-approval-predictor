@@ -29,7 +29,7 @@ export default function LoanApprovalUI() {
 
     try {
       // CHANGE THIS URL WITH YOUR BACKEND API
-      const response = await fetch("http://127.0.0.1:5000/predict", {
+      const response = await fetch("https://loan-approval-backend-atrs.onrender.com/predict", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

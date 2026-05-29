@@ -1,0 +1,35 @@
+# LoanPredict AI
+
+An AI-powered Loan Approval Prediction System built using:
+
+- React
+- Tailwind CSS
+- Flask
+- Scikit-Learn
+- Machine Learning
+
+## Features
+
+- Predicts loan approval status
+- Responsive UI
+- Flask REST API backend
+- Machine Learning model integration
+- Deployed on Render
+
+## Live Demo
+
+Frontend:
+https://loan-approval-frontend-27g3.onrender.com/
+
+Backend:
+https://loan-approval-backend-atrs.onrender.com/
+
+## Technologies Used
+
+React
+Tailwind CSS
+Flask
+Scikit-Learn
+Pandas
+NumPy
+Joblib
